@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.0.42",
-  "changelog": "发布新版本时把 versionCode 改为大于当前版本，并填写更新内容",
-  "url": "https://github.com/dajieyu/vrc-kuaijie-config/releases/latest"
+  "versionCode": 63,
+  "versionName": "0.0.63",
+  "changelog": "1. 修复二级页右上角跳转图标，点击直接打开系统浏览器\n2. 去除同组入口，二级页统一新增「点击右上角图标跳转或复制」提示\n3. 关于页首个联系入口改为代注册须知，新增技术支持（超级小爱 / Qoder CN / WorkBuddy）\n4. 修复 ERR_CACHE_MISS 与联网权限误判，清理废弃代码",
+  "url": "https://github.com/dajieyu/vrc-kuaijie/releases/latest"
 }
